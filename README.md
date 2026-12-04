@@ -19,6 +19,8 @@ Pilih judul atau gambar untuk melihat ringkasan, kredit tim, dan tangkapan layar
 [Lihat katalog 9 proyek](CATALOG.md).
 <!-- SFR-PORTFOLIO:END -->
 
+**Proyek ke-9:** [Galeri NFT Karya Mahasiswa Berbasis Smart Contract & AI](proyek/galeri-nft-polnes/README.md) · **Ringkasan sementara** (belum ada tangkapan layar).
+
 ## Format entri proyek
 
 - **Judul dan ringkasan:** masalah, pengguna sasaran, dan solusi.
