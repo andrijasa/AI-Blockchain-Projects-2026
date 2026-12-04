@@ -21,6 +21,22 @@ Pilih judul atau gambar untuk melihat ringkasan, kredit tim, dan tangkapan layar
 
 **Proyek ke-9:** [Galeri NFT Karya Mahasiswa Berbasis Smart Contract & AI](proyek/galeri-nft-polnes/README.md) · **Ringkasan sementara** (belum ada tangkapan layar).
 
+## Repositori GitHub tim
+
+| Proyek | Repositori |
+| --- | --- |
+| Galeri Kuliner Lokal | Menunggu konfirmasi tautan resmi dari tim. |
+| SunnyRest | Menunggu tautan versi publik yang tidak menampilkan NIM. |
+| Neji Quest | Menunggu tautan versi publik yang tidak menampilkan NIM. |
+| Mulawarman Heritage | [Buka repositori tim](https://github.com/Akbarco/mulawarman-heritage) |
+| Sistem NFT Ticketing untuk Informatics EXPO 2026 | [Buka repositori tim](https://github.com/orang6367-cpu/informatics-expo-2026) |
+| DApp Galeri Pameran dan Kurasi Karya Digital Mahasiswa | [Buka repo yang dicantumkan di Form Penilaian](https://github.com/abdieltpc-dotcom/Gallery-NFT) |
+| Polnes Berunjuk Karya | Menunggu tautan versi publik yang tidak menampilkan NIM. |
+| ART CURATION VOTING WEB3 | Menunggu konfirmasi tautan versi publik tanpa tautan Drive yang belum diverifikasi. |
+| Galeri NFT Karya Mahasiswa Berbasis Smart Contract & AI | [Buka repo yang dicantumkan di Form Penilaian](https://github.com/abdieltpc-dotcom/Gallery-NFT) |
+
+Dua entri galeri mencantumkan repo GitHub yang sama di Form Penilaian.
+
 ## Format entri proyek
 
 - **Judul dan ringkasan:** masalah, pengguna sasaran, dan solusi.
