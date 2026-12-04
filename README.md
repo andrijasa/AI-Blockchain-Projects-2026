@@ -25,17 +25,17 @@ Pilih judul atau gambar untuk melihat ringkasan, kredit tim, dan tangkapan layar
 
 | Proyek | Repositori |
 | --- | --- |
-| Galeri Kuliner Lokal | Menunggu konfirmasi tautan resmi dari tim. |
-| SunnyRest | Menunggu tautan versi publik yang tidak menampilkan NIM. |
-| Neji Quest | Menunggu tautan versi publik yang tidak menampilkan NIM. |
+| Galeri Kuliner Lokal | [Buka repo yang tercantum di bahan proyek](https://github.com/yllnore/Galeri-Kuliner-Lokal) · belum dikonfirmasi tim |
+| SunnyRest | [Buka repositori dari folder proyek](https://github.com/WannnXVZ/SunnyRest) · belum dikonfirmasi tim |
+| Neji Quest | [Buka repositori tim](https://github.com/azewptr/NEJI-QUEST) |
 | Mulawarman Heritage | [Buka repositori tim](https://github.com/Akbarco/mulawarman-heritage) |
 | Sistem NFT Ticketing untuk Informatics EXPO 2026 | [Buka repositori tim](https://github.com/orang6367-cpu/informatics-expo-2026) |
 | DApp Galeri Pameran dan Kurasi Karya Digital Mahasiswa | [Buka repo yang dicantumkan di Form Penilaian](https://github.com/abdieltpc-dotcom/Gallery-NFT) |
-| Polnes Berunjuk Karya | Menunggu tautan versi publik yang tidak menampilkan NIM. |
-| ART CURATION VOTING WEB3 | Menunggu konfirmasi tautan versi publik tanpa tautan Drive yang belum diverifikasi. |
+| Polnes Berunjuk Karya | [Buka repo yang dicantumkan di Form Penilaian](https://github.com/thirtyfp-cyber/polnes-berunjuk-karya) |
+| ART CURATION VOTING WEB3 | [Buka repo yang dicantumkan di Form Penilaian](https://github.com/rafizzr0/Art-Curation-Voting-Web3) |
 | Galeri NFT Karya Mahasiswa Berbasis Smart Contract & AI | [Buka repo yang dicantumkan di Form Penilaian](https://github.com/abdieltpc-dotcom/Gallery-NFT) |
 
-Dua entri galeri mencantumkan repo GitHub yang sama di Form Penilaian.
+Dua entri galeri mencantumkan repo GitHub yang sama di Form Penilaian. Akses dan isi repositori dikelola oleh masing-masing tim.
 
 ## Format entri proyek
 
