@@ -4,7 +4,9 @@ Portofolio Proyek Akhir Terpadu Kecerdasan Buatan dan Blockchain, Program Studi 
 
 ## Katalog proyek
 
-Belum ada karya mahasiswa yang dipublikasikan. Katalog ini akan memuat lima proyek setelah izin dan materi publikasinya diperiksa.
+<!-- SFR-PORTFOLIO:START -->
+[Lihat katalog 9 proyek](CATALOG.md).
+<!-- SFR-PORTFOLIO:END -->
 
 ## Format entri proyek
 

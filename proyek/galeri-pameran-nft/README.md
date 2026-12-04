@@ -1,0 +1,12 @@
+# DApp Galeri Pameran dan Kurasi Karya Digital Mahasiswa
+
+Galeri untuk pengajuan dan peninjauan karya seperti animasi 3D, ilustrasi, dan desain antarmuka. CNN menyarankan kategori karya untuk membantu kurator. Kurator meninjau pengajuan sebelum NFT ERC-721 diterbitkan dengan rujukan metadata IPFS.
+
+**Kredit proyek:** Kelompok 3 Gallery
+
+**Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
+
+![Tampilan awal galeri karya digital.](screenshot-1.webp)
+
+Tampilan awal galeri karya digital.
+

@@ -1,0 +1,38 @@
+{
+  "galeri-kuliner": {
+    "title": "Galeri Kuliner Lokal",
+    "path": "proyek/galeri-kuliner/README.md"
+  },
+  "sunnyrest": {
+    "title": "SunnyRest",
+    "path": "proyek/sunnyrest/README.md"
+  },
+  "neji-quest": {
+    "title": "Neji Quest",
+    "path": "proyek/neji-quest/README.md"
+  },
+  "mulawarman-heritage": {
+    "title": "Mulawarman Heritage",
+    "path": "proyek/mulawarman-heritage/README.md"
+  },
+  "nft-ticketing-expo": {
+    "title": "Sistem NFT Ticketing untuk Informatics EXPO 2026",
+    "path": "proyek/nft-ticketing-expo/README.md"
+  },
+  "galeri-pameran-nft": {
+    "title": "DApp Galeri Pameran dan Kurasi Karya Digital Mahasiswa",
+    "path": "proyek/galeri-pameran-nft/README.md"
+  },
+  "polnes-berunjuk-karya": {
+    "title": "Polnes Berunjuk Karya",
+    "path": "proyek/polnes-berunjuk-karya/README.md"
+  },
+  "art-curation-voting": {
+    "title": "ART CURATION VOTING WEB3",
+    "path": "proyek/art-curation-voting/README.md"
+  },
+  "galeri-nft-polnes": {
+    "title": "Galeri NFT Karya Mahasiswa Berbasis Smart Contract & AI",
+    "path": "proyek/galeri-nft-polnes/README.md"
+  }
+}

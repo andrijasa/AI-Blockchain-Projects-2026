@@ -1,0 +1,11 @@
+# AI Blockchain Projects 2026
+
+- [ART CURATION VOTING WEB3](proyek/art-curation-voting/README.md)
+- [DApp Galeri Pameran dan Kurasi Karya Digital Mahasiswa](proyek/galeri-pameran-nft/README.md)
+- [Galeri Kuliner Lokal](proyek/galeri-kuliner/README.md)
+- [Galeri NFT Karya Mahasiswa Berbasis Smart Contract & AI](proyek/galeri-nft-polnes/README.md)
+- [Mulawarman Heritage](proyek/mulawarman-heritage/README.md)
+- [Neji Quest](proyek/neji-quest/README.md)
+- [Polnes Berunjuk Karya](proyek/polnes-berunjuk-karya/README.md)
+- [Sistem NFT Ticketing untuk Informatics EXPO 2026](proyek/nft-ticketing-expo/README.md)
+- [SunnyRest](proyek/sunnyrest/README.md)
