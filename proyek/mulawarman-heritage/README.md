@@ -6,6 +6,8 @@ Museum digital untuk menjelajahi koleksi budaya. MobileNetV2 membantu mengelompo
 
 **Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
 
+**Repo GitHub:** [Buka repositori tim](https://github.com/Akbarco/mulawarman-heritage)
+
 ![Katalog artefak pengunjung.](screenshot-1.webp)
 
 Katalog artefak pengunjung.
