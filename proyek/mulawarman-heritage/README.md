@@ -4,7 +4,7 @@ Museum digital untuk menjelajahi koleksi budaya. MobileNetV2 membantu mengelompo
 
 **Kredit proyek:** SAMSEB — Muhammad Akbar; Amdy Nurdiansyah; Anugrah Wicaksono; Muhammad Nur Arifin
 
-**Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
+**Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
 **Repo GitHub:** [Buka repositori tim](https://github.com/Akbarco/mulawarman-heritage)
 
