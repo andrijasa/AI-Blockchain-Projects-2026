@@ -4,7 +4,7 @@ Inventori kartu untuk gim edukasi, dengan kategori ramuan, senjata, dan perisai.
 
 **Kredit proyek:** Kelompok Neji — Revianna Isnaina Arofa; Dakhirotun Naja; Azera Putri
 
-**Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
+**Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
 ![Unggah ilustrasi kartu dan saran AI.](screenshot-1.webp)
 
