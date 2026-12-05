@@ -4,7 +4,7 @@ Arsip foto yang mempertahankan berkas asli saat membuat versi restorasi. Efficie
 
 **Kredit proyek:** Antara Kamu, Aku, dan Dia — Hanafi Purnama Yudi; Muhammad Arief Irawan; Haikal Alie Rhanditya
 
-**Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
+**Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
 **Repo GitHub:** [Buka repositori tim](https://github.com/WannnXVZ/SunnyRest)
 
