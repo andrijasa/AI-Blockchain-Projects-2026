@@ -6,6 +6,8 @@ Prototipe kurasi dan pemungutan suara karya melalui Web3. Dua model menyarankan 
 
 **Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
 
+**Repo GitHub:** [Buka repositori tim](https://github.com/rafizzr0/Art-Curation-Voting-Web3)
+
 ![Katalog karya dan tombol pemungutan suara.](screenshot-1.webp)
 
 Katalog karya dan tombol pemungutan suara.
