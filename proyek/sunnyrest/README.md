@@ -6,6 +6,8 @@ Arsip foto yang mempertahankan berkas asli saat membuat versi restorasi. Efficie
 
 **Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
 
+**Repo GitHub:** [Buka repositori tim](https://github.com/WannnXVZ/SunnyRest)
+
 ![Galeri arsip foto.](screenshot-1.webp)
 
 Galeri arsip foto.
