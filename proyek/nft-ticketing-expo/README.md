@@ -6,6 +6,8 @@ Prototipe penerbitan dan validasi tiket pameran. AI mengklasifikasikan gambar da
 
 **Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
 
+**Repo GitHub:** [Buka repositori tim](https://github.com/orang6367-cpu/informatics-expo-2026)
+
 ![Inferensi CNN dan draf deskripsi untuk ditinjau admin.](screenshot-1.webp)
 
 Inferensi CNN dan draf deskripsi untuk ditinjau admin.
