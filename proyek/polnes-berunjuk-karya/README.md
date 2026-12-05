@@ -4,7 +4,7 @@ Prototipe pameran karya yang menggabungkan kurasi konten dan pengelolaan tiket. 
 
 **Kredit proyek:** Tim Polnes Berunjuk Karya
 
-**Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
+**Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
 ![Panel panitia dengan saran kategori AI.](screenshot-1.webp)
 
