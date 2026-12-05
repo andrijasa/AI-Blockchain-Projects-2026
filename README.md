@@ -2,6 +2,8 @@
 
 Portofolio Proyek Akhir Terpadu Kecerdasan Buatan dan Blockchain, Program Studi D4 Teknologi Informatika Multimedia, Politeknik Negeri Samarinda.
 
+**Kurator dan pengelola katalog:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D.
+
 ## Delapan proyek unggulan
 
 Pilih judul atau gambar untuk melihat ringkasan, kredit tim, dan tangkapan layar lainnya.
