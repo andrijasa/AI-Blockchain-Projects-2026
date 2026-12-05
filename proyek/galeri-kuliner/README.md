@@ -6,6 +6,8 @@ Dokumentasi kuliner tradisional Indonesia dari foto hidangan. MobileNetV2 menyar
 
 **Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
 
+**Repo GitHub:** [Buka repositori tim](https://github.com/yllnore/Galeri-Kuliner-Lokal)
+
 ![Form unggah dan kurasi foto.](screenshot-1.webp)
 
 Form unggah dan kurasi foto.
