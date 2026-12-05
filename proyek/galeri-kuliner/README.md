@@ -2,7 +2,7 @@
 
 Dokumentasi kuliner tradisional Indonesia dari foto hidangan. MobileNetV2 menyarankan kategori seperti pempek, rendang, atau soto. Kurator meninjau hasilnya sebelum pencatatan. Prototipe mencatat entri dengan ERC-721 dan menggunakan IPFS untuk metadata.
 
-**Kredit proyek:** Kelompok 3
+**Kredit proyek:** Kelompok 3 — Muhammad Reza Saputra; Anggi Prasetya Wati; Nabila Nurnaila; Gerin Rizky; Nur Asinta Noviyani
 
 **Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
 
