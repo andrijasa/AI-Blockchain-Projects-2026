@@ -4,7 +4,7 @@ Prototipe kurasi dan pemungutan suara karya melalui Web3. Dua model menyarankan 
 
 **Kredit proyek:** VOTING WEB3 K2 — Ridho Ardiansyah; Muhammad Rafi; Fabyan Alfarizzi; Andi Sri Nabila Fitriani Syamsu
 
-**Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
+**Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
 **Repo GitHub:** [Buka repositori tim](https://github.com/rafizzr0/Art-Curation-Voting-Web3)
 
