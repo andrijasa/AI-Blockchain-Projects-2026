@@ -4,7 +4,7 @@ Prototipe penerbitan dan validasi tiket pameran. AI mengklasifikasikan gambar da
 
 **Kredit proyek:** Halo Blockchain dan AI — Reza Kurniawan; Riski Anisar; Masni; Fakhirah Nasywa Shabrina
 
-**Dosen pengampu:** M. Farman Andrijasa · Politeknik Negeri Samarinda
+**Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
 **Repo GitHub:** [Buka repositori tim](https://github.com/orang6367-cpu/informatics-expo-2026)
 
