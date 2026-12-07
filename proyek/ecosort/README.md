@@ -1,6 +1,6 @@
 # EcoSort
 
-Prototipe web untuk edukasi pemilahan sampah. Sistem menggunakan AI untuk membantu mengenali dan mengelompokkan sampah dari gambar, lalu menyajikan kartu edukasi digital melalui smart contract ERC-1155 pada jaringan uji Sepolia.
+Prototipe web untuk membantu pelajar dan rumah tangga memilah sampah dari foto ke tiga kategori: organik, plastik, dan kertas. Sistem memakai YOLO11n untuk deteksi objek, MobileNetV2 untuk klasifikasi, dan Gemini untuk menyusun panduan pemilahan. Kurator dapat mengoreksi kategori sebelum menerbitkan kartu edukasi ERC-1155 dengan kuota edisi di jaringan uji Sepolia.
 
 **Tim:** EcoSort
 
