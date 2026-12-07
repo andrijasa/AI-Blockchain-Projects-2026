@@ -1,6 +1,6 @@
 # Sistem Galeri Karya Multimedia
 
-Prototipe galeri untuk mengurasi poster, ilustrasi, dan foto. Model klasifikasi citra menyarankan kategori, dan model bahasa menyiapkan draf deskripsi untuk ditinjau kurator. IPFS menyimpan media dan metadata; smart contract ERC-721 mencatat token pada jaringan uji Sepolia.
+Prototipe galeri untuk mengurasi poster, ilustrasi, dan foto. CNN menyarankan kategori dan model bahasa menyiapkan draf deskripsi untuk ditinjau kurator. Gambar serta metadata akhir disimpan di IPFS, lalu kurator menerbitkan token ERC-721 di jaringan uji Sepolia.
 
 **Tim:** 3 Princess
 
