@@ -17,13 +17,26 @@ Pilih judul atau gambar untuk melihat ringkasan, kredit tim, dan tangkapan layar
 | **[Sistem NFT Ticketing untuk Informatics EXPO 2026](proyek/nft-ticketing-expo/README.md)**<br>Tiket kegiatan berbasis NFT dengan bantuan AI untuk materi acara.<br><a href="proyek/nft-ticketing-expo/README.md"><img src="proyek/nft-ticketing-expo/screenshot-1.webp" alt="Tangkapan layar Sistem NFT Ticketing untuk Informatics EXPO 2026" width="320"></a> | **[DApp Galeri Pameran dan Kurasi Karya Digital Mahasiswa](proyek/galeri-pameran-nft/README.md)**<br>Galeri karya mahasiswa dengan kurasi AI dan NFT.<br><a href="proyek/galeri-pameran-nft/README.md"><img src="proyek/galeri-pameran-nft/screenshot-1.webp" alt="Tangkapan layar DApp Galeri Pameran dan Kurasi Karya Digital Mahasiswa" width="320"></a> |
 | **[Polnes Berunjuk Karya](proyek/polnes-berunjuk-karya/README.md)**<br>Prototipe pameran, kurasi karya, dan validasi tiket.<br><a href="proyek/polnes-berunjuk-karya/README.md"><img src="proyek/polnes-berunjuk-karya/screenshot-1.webp" alt="Tangkapan layar Polnes Berunjuk Karya" width="320"></a> | **[ART CURATION VOTING WEB3](proyek/art-curation-voting/README.md)**<br>Kurasi dan voting Web3 dengan saran kategori dari AI.<br><a href="proyek/art-curation-voting/README.md"><img src="proyek/art-curation-voting/screenshot-1.webp" alt="Tangkapan layar ART CURATION VOTING WEB3" width="320"></a> |
 
-## Daftar lengkap proyek
+## Semua proyek
 
 <!-- SFR-PORTFOLIO:START -->
+- [ART CURATION VOTING WEB3](proyek/art-curation-voting/README.md)
+- [DApp Galeri Pameran dan Kurasi Karya Digital Mahasiswa](proyek/galeri-pameran-nft/README.md)
+- [Galeri Kuliner Lokal](proyek/galeri-kuliner/README.md)
+- [Galeri NFT Karya Mahasiswa Berbasis Smart Contract & AI](proyek/galeri-nft-polnes/README.md)
+- [Mulawarman Heritage](proyek/mulawarman-heritage/README.md)
+- [Neji Quest](proyek/neji-quest/README.md)
+- [Polnes Berunjuk Karya](proyek/polnes-berunjuk-karya/README.md)
+- [Sistem NFT Ticketing untuk Informatics EXPO 2026](proyek/nft-ticketing-expo/README.md)
+- [SunnyRest](proyek/sunnyrest/README.md)
+- [Sistem Galeri Karya Multimedia (Tim 3 Princess)](proyek/galeri-karya-multimedia-3-princess/README.md)
+- [EcoSort](proyek/ecosort/README.md)
+- [MultimediaChain](proyek/multimediachain/README.md)
+- [Galeri Fotografi](proyek/galeri-fotografi/README.md)
+
 [Lihat katalog 13 proyek](CATALOG.md).
 <!-- SFR-PORTFOLIO:END -->
 
-**Proyek ke-9:** [Galeri NFT Karya Mahasiswa Berbasis Smart Contract & AI](proyek/galeri-nft-polnes/README.md) · **Ringkasan sementara** (belum ada tangkapan layar).
 
 ## Repositori GitHub tim
 
