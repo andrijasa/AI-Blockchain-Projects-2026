@@ -4,7 +4,9 @@ Portofolio Proyek Akhir Terpadu Kecerdasan Buatan dan Blockchain, Program Studi 
 
 **Kurator dan pengelola katalog:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D.
 
-## Delapan proyek unggulan
+<a name="delapan-proyek-unggulan"></a>
+
+## Beberapa proyek unggulan
 
 Pilih judul atau gambar untuk melihat ringkasan, kredit tim, dan tangkapan layar lainnya.
 
