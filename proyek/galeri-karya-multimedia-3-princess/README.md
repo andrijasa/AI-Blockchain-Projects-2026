@@ -8,6 +8,6 @@ Prototipe galeri untuk mengurasi poster, ilustrasi, dan foto. CNN menyarankan ka
 
 **Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
-**Repositori tim:** [WebGaleriP1Script](https://github.com/bailu77/WebGaleriP1Script)
+**Repo GitHub:** [Buka repositori tim](https://github.com/bailu77/WebGaleriP1Script)
 
 **Status katalog:** Ringkasan awal.
