@@ -4,4 +4,6 @@ Prototipe galeri yang menggunakan MobileNetV2 untuk menyarankan tiga genre foto:
 
 **Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
+**Repo GitHub:** [Buka repositori tim](https://github.com/viernes88/Project_Galeri_Karya_Multimedia)
+
 [Daftar lengkap proyek](../../CATALOG.md)
