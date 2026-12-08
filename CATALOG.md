@@ -16,3 +16,4 @@
 - [SORTIFY: PLATFORM EDUKASI SAMPAH CERDAS TERINTEGRASI KECERDASAN BUATAN DAN TOKEN IPFS](proyek/sortify/README.md) · Ringkasan awal
 - [Museum Digital](proyek/museum-digital/README.md) · Ringkasan awal
 - [Konserva Borneo](proyek/konserva-borneo/README.md) · Ringkasan awal
+- [Galeri Karya Multimedia (GKM) Berbasis Kecerdasan Buatan dan Blockchain](proyek/galeri-karya-multimedia-gkm/README.md) · Ringkasan awal
