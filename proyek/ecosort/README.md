@@ -6,6 +6,6 @@ Prototipe web untuk membantu pelajar dan rumah tangga memilah sampah dari foto k
 
 **Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
-**Repositori tim:** [EcoSort](https://github.com/Rayh4nnn/EcoSort)
+**Repo GitHub:** [Buka repositori tim](https://github.com/Rayh4nnn/EcoSort)
 
 **Status katalog:** Ringkasan awal.
