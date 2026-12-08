@@ -22,8 +22,9 @@ Pilih judul atau gambar untuk membuka halaman detail. Tangkapan layar ditampilka
 | **[Galeri NFT Karya Mahasiswa Berbasis Smart Contract & AI](proyek/galeri-nft-polnes/README.md)**<br>Kurasi karya mahasiswa dan penerbitan NFT pada jaringan uji lokal. | **[Sistem Galeri Karya Multimedia (Tim 3 Princess)](proyek/galeri-karya-multimedia-3-princess/README.md)**<br>Kurasi poster, ilustrasi, dan foto dengan bantuan CNN dan AI penyusun deskripsi. |
 | **[EcoSort](proyek/ecosort/README.md)**<br>Edukasi pemilahan sampah dari foto dengan kartu digital ERC-1155. | **[MultimediaChain](proyek/multimediachain/README.md)**<br>Klasifikasi dan kurasi karya multimedia sebelum penerbitan ERC-721. |
 | **[Galeri Fotografi](proyek/galeri-fotografi/README.md)**<br>Klasifikasi genre lanskap, makro, dan potret dengan kurasi manusia. | **[SORTIFY: PLATFORM EDUKASI SAMPAH CERDAS TERINTEGRASI KECERDASAN BUATAN DAN TOKEN IPFS](proyek/sortify/README.md)**<br>Ringkasan awal. |
+| **[Museum Digital](proyek/museum-digital/README.md)**<br>Ringkasan awal. | |
 
-[Lihat katalog 14 proyek](CATALOG.md).
+[Lihat katalog 15 proyek](CATALOG.md).
 <!-- SFR-PORTFOLIO:END -->
 
 ## Repositori GitHub tim
