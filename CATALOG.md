@@ -17,3 +17,4 @@
 - [Museum Digital](proyek/museum-digital/README.md) · Ringkasan awal
 - [Konserva Borneo](proyek/konserva-borneo/README.md) · Ringkasan awal
 - [Galeri Karya Multimedia (GKM) Berbasis Kecerdasan Buatan dan Blockchain](proyek/galeri-karya-multimedia-gkm/README.md) · Ringkasan awal
+- [Katalog Kuliner](proyek/katalog-kuliner/README.md) · Ringkasan awal
