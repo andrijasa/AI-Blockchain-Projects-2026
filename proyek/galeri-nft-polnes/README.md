@@ -6,3 +6,6 @@ Prototipe galeri untuk mengajukan dan mengkurasi karya digital mahasiswa. CNN me
 
 **Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
+**Repo GitHub:** [Buka repositori tim](https://github.com/abdieltpc-dotcom/Gallery-NFT)
+
+Tim mencantumkan tautan repo yang sama pada entri DApp Galeri Pameran. Tautan ini belum membedakan versi kedua entri.
