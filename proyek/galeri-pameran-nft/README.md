@@ -6,9 +6,8 @@ Galeri untuk pengajuan dan peninjauan karya seperti animasi 3D, ilustrasi, dan d
 
 **Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
-**Repo GitHub:** [Repositori yang dicantumkan di Form Penilaian](https://github.com/abdieltpc-dotcom/Gallery-NFT)
+**Repo GitHub:** [Buka repositori tim](https://github.com/abdieltpc-dotcom/Gallery-NFT)
 
 ![Tampilan awal galeri karya digital.](screenshot-1.webp)
 
 Tampilan awal galeri karya digital.
-
