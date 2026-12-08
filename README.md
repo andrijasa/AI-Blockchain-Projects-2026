@@ -21,9 +21,9 @@ Pilih judul atau gambar untuk membuka halaman detail. Tangkapan layar ditampilka
 | **[Polnes Berunjuk Karya](proyek/polnes-berunjuk-karya/README.md)**<br>Prototipe pameran, kurasi karya, dan validasi tiket.<br><a href="proyek/polnes-berunjuk-karya/README.md"><img src="proyek/polnes-berunjuk-karya/screenshot-1.webp" alt="Tangkapan layar Polnes Berunjuk Karya" width="320"></a> | **[ART CURATION VOTING WEB3](proyek/art-curation-voting/README.md)**<br>Kurasi dan voting Web3 dengan saran kategori dari AI.<br><a href="proyek/art-curation-voting/README.md"><img src="proyek/art-curation-voting/screenshot-1.webp" alt="Tangkapan layar ART CURATION VOTING WEB3" width="320"></a> |
 | **[Galeri NFT Karya Mahasiswa Berbasis Smart Contract & AI](proyek/galeri-nft-polnes/README.md)**<br>Kurasi karya mahasiswa dan penerbitan NFT pada jaringan uji lokal. | **[Sistem Galeri Karya Multimedia (Tim 3 Princess)](proyek/galeri-karya-multimedia-3-princess/README.md)**<br>Kurasi poster, ilustrasi, dan foto dengan bantuan CNN dan AI penyusun deskripsi. |
 | **[EcoSort](proyek/ecosort/README.md)**<br>Edukasi pemilahan sampah dari foto dengan kartu digital ERC-1155. | **[MultimediaChain](proyek/multimediachain/README.md)**<br>Klasifikasi dan kurasi karya multimedia sebelum penerbitan ERC-721. |
-| **[Galeri Fotografi](proyek/galeri-fotografi/README.md)**<br>Klasifikasi genre lanskap, makro, dan potret dengan kurasi manusia. |  |
+| **[Galeri Fotografi](proyek/galeri-fotografi/README.md)**<br>Klasifikasi genre lanskap, makro, dan potret dengan kurasi manusia. | **[SORTIFY: PLATFORM EDUKASI SAMPAH CERDAS TERINTEGRASI KECERDASAN BUATAN DAN TOKEN IPFS](proyek/sortify/README.md)**<br>Ringkasan awal. |
 
-[Lihat katalog 13 proyek](CATALOG.md).
+[Lihat katalog 14 proyek](CATALOG.md).
 <!-- SFR-PORTFOLIO:END -->
 
 ## Repositori GitHub tim
