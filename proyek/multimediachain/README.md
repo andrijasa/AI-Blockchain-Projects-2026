@@ -4,4 +4,6 @@ Prototipe galeri untuk fotografi, ilustrasi, dan poster. MobileNetV2 menyarankan
 
 **Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
+**Repo GitHub:** [Buka repositori tim](https://github.com/nadiahlw11-svg/MultimediaChain)
+
 **Status katalog:** Ringkasan awal.
