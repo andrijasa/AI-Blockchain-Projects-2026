@@ -13,3 +13,4 @@
 - [EcoSort](proyek/ecosort/README.md) · Ringkasan awal
 - [MultimediaChain](proyek/multimediachain/README.md) · Ringkasan awal
 - [Galeri Fotografi](proyek/galeri-fotografi/README.md) · Ringkasan awal
+- [SORTIFY: PLATFORM EDUKASI SAMPAH CERDAS TERINTEGRASI KECERDASAN BUATAN DAN TOKEN IPFS](proyek/sortify/README.md) · Ringkasan awal
