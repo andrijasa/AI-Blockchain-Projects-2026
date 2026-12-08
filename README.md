@@ -23,9 +23,9 @@ Pilih judul atau gambar untuk membuka halaman detail. Tangkapan layar ditampilka
 | **[EcoSort](proyek/ecosort/README.md)**<br>Edukasi pemilahan sampah dari foto dengan kartu digital ERC-1155. | **[MultimediaChain](proyek/multimediachain/README.md)**<br>Klasifikasi dan kurasi karya multimedia sebelum penerbitan ERC-721. |
 | **[Galeri Fotografi](proyek/galeri-fotografi/README.md)**<br>Klasifikasi genre lanskap, makro, dan potret dengan kurasi manusia. | **[SORTIFY: PLATFORM EDUKASI SAMPAH CERDAS TERINTEGRASI KECERDASAN BUATAN DAN TOKEN IPFS](proyek/sortify/README.md)**<br>Ringkasan awal. |
 | **[Museum Digital](proyek/museum-digital/README.md)**<br>Ringkasan awal. | **[Konserva Borneo](proyek/konserva-borneo/README.md)**<br>Ringkasan awal. |
-| **[Galeri Karya Multimedia (GKM) Berbasis Kecerdasan Buatan dan Blockchain](proyek/galeri-karya-multimedia-gkm/README.md)**<br>Ringkasan awal. | |
+| **[Galeri Karya Multimedia (GKM) Berbasis Kecerdasan Buatan dan Blockchain](proyek/galeri-karya-multimedia-gkm/README.md)**<br>Ringkasan awal. | **[Katalog Kuliner](proyek/katalog-kuliner/README.md)**<br>Ringkasan awal. |
 
-[Lihat katalog 17 proyek](CATALOG.md).
+[Lihat katalog 18 proyek](CATALOG.md).
 <!-- SFR-PORTFOLIO:END -->
 
 ## Repositori GitHub tim
