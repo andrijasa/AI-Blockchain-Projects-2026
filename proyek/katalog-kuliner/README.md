@@ -22,3 +22,9 @@ Katalog digital untuk mendokumentasikan kuliner khas Samarinda. Prototipe ini me
 **Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
 **Repo GitHub:** [Buka kode frontend](https://github.com/dnsalfarizki17/katalog_kuliner_TIM5A/blob/main/frontend/src/App.jsx)
+
+## Tangkapan layar demo
+
+Cuplikan data demo dari repositori tim, ditampilkan atas izin tim.
+
+![Alur kurasi foto dan saran kategori untuk hidangan Samarinda](https://raw.githubusercontent.com/dnsalfarizki17/katalog_kuliner_TIM5A/e180132f4abf187f709f24271c35ca5b5077091d/docs/Gambar3.1_Alur_Kurasi_AI.png)
