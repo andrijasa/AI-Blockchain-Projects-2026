@@ -9,4 +9,12 @@ Prototipe web edukasi pemilahan sampah. Pengguna mengunggah foto sampah untuk me
 
 **Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
-**Repo GitHub:** Tautan dari tim belum dapat dibuka secara publik.
+**Dokumentasi demo:** [Showcase publik Sortify](https://github.com/rayzxnxu/sortify-showcase/tree/d534f655285aa9dd76a8c8ffd7b43edd6d4ef24e). Repositori kode tim tetap privat.
+
+## Tangkapan layar demo
+
+Cuplikan data demo dari repositori tim, ditampilkan atas izin tim.
+
+![Halaman awal Sortify untuk klasifikasi sampah](https://raw.githubusercontent.com/rayzxnxu/sortify-showcase/d534f655285aa9dd76a8c8ffd7b43edd6d4ef24e/01_halaman_awal.png)
+
+![Galeri kartu edukasi ERC-1155](https://raw.githubusercontent.com/rayzxnxu/sortify-showcase/d534f655285aa9dd76a8c8ffd7b43edd6d4ef24e/03_galeri_kartu.png)
