@@ -19,3 +19,4 @@
 - [Galeri Karya Multimedia (GKM) Berbasis Kecerdasan Buatan dan Blockchain](proyek/galeri-karya-multimedia-gkm/README.md)
 - [Katalog Kuliner](proyek/katalog-kuliner/README.md)
 - [ISEKAI IT](proyek/isekai-it/README.md) · Ringkasan awal
+- [Mahakam Rasa](proyek/mahakam-rasa/README.md) · Ringkasan awal
