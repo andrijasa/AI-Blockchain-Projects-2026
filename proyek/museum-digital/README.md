@@ -10,3 +10,7 @@ Prototipe museum digital untuk menjelajahi koleksi, mengenali kategori foto kole
 **Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
 **Repo GitHub:** [Buka repositori tim](https://github.com/fhaputri12-droid/Museum-Digital-Terpadu)
+
+![Halaman awal prototipe Museum Digital Terpadu, dengan alamat dompet disamarkan.](screenshot-1.jpg)
+
+Halaman awal prototipe, tanpa foto koleksi.
