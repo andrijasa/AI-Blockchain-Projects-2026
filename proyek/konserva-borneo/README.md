@@ -1,11 +1,10 @@
 # Konserva Borneo
 
-Prototipe kartu edukasi untuk mengenalkan flora Kalimantan. Pengguna mengunggah foto, lalu sistem memberi saran identifikasi; foto yang tidak dapat dikenali dengan yakin tidak langsung diberi kategori pasti.
+KonservaBorneo adalah prototipe kartu edukasi flora Kalimantan. Sistem memberi saran kategori dari foto. Alurnya dirancang untuk diperiksa kurator, tetapi keputusan kurator dalam evaluasi masih disimulasikan.
+
+Evaluasi klasifikasi memakai 30 citra sintetis, terpisah dari demo foto nyata. Kartu dicatat melalui kontrak pintar di jaringan uji. Keberhasilan transaksi tidak membuktikan bahwa berkas dapat diakses melalui IPFS publik.
 
 **Tim:** Konserva Borneo
-
-- **AI:** analisis citra untuk menyarankan kategori flora.
-- **Blockchain:** kartu edukasi dicatat melalui kontrak pintar pada jaringan uji. Peninjauan kurator tetap diperlukan sebelum kartu diterbitkan.
 
 **Dosen pengampu:** M. Farman Andrijasa, S.Kom., M.Kom., Ph.D. · Politeknik Negeri Samarinda
 
