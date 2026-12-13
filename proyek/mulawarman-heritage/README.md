@@ -1,6 +1,10 @@
 # Mulawarman Heritage
 
-Museum digital untuk menjelajahi koleksi budaya. MobileNetV2 membantu mengelompokkan foto artefak. Pemandu virtual menjawab pertanyaan dengan merujuk pada katalog kuratorial. IPFS menyimpan media dan metadata. ERC-721 digunakan untuk sertifikat digital koleksi setelah tinjauan kurator.
+Prototipe museum digital untuk menjelajahi koleksi budaya, membantu kurasi foto artefak, dan mencatat versi katalog dengan ERC-721.
+
+**Yang diuji:** Kedua varian MobileNetV2 mengklasifikasikan 33 dari 33 citra uji dengan benar. Pemeriksaan MD5 memastikan tidak ada berkas identik antarpartisi, tetapi tidak membuktikan bahwa artefaknya berbeda. Panduan katalog TF-IDF diuji dalam 10 skenario pencarian lokal, bukan sebagai uji model generatif. Enam skenario integrasi dijalankan pada prototipe lokal.
+
+**Yang didemokan:** Antarmuka kurator dan pengunjung, penyimpanan lokal media dan metadata, serta penerbitan versi katalog melalui ERC-721. Catatan token tidak membuktikan keaslian fisik artefak.
 
 **Kredit proyek:** SAMSEB — Muhammad Akbar; Amdy Nurdiansyah; Anugrah Wicaksono; Muhammad Nur Arifin
 
