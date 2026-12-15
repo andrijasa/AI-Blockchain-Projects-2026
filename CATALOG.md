@@ -20,3 +20,4 @@
 - [Katalog Kuliner](proyek/katalog-kuliner/README.md)
 - [ISEKAI IT](proyek/isekai-it/README.md) · Ringkasan awal
 - [Mahakam Rasa](proyek/mahakam-rasa/README.md) · Ringkasan awal
+- [Kartu Flora Digital](proyek/kartu-flora-digital/README.md) · Ringkasan awal

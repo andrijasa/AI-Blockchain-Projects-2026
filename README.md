@@ -25,8 +25,9 @@ Pilih judul atau gambar untuk membuka halaman detail. Tangkapan layar ditampilka
 | **[Museum Digital](proyek/museum-digital/README.md)**<br>Museum digital dengan klasifikasi foto koleksi, pemandu dialog, dan sertifikat ERC-721. | **[Konserva Borneo](proyek/konserva-borneo/README.md)**<br>Kartu edukasi flora Kalimantan dengan saran identifikasi AI dan kurasi.<br><a href="proyek/konserva-borneo/README.md"><img src="https://raw.githubusercontent.com/Lanaaaaa05/Project-Blockchain-dan-Kecerdasan-Buatan/4d4a33dd5053e860781b8903dbe8bf87ecf4e6a3/06_Laporan_dan_Demo/screenshots/01_halaman_siswa.png" alt="Halaman siswa Konserva Borneo" width="320"></a> |
 | **[Galeri Karya Multimedia (GKM) Berbasis Kecerdasan Buatan dan Blockchain](proyek/galeri-karya-multimedia-gkm/README.md)**<br>Kurasi karya multimedia dengan saran kategori dan deskripsi AI sebelum pencatatan NFT. | **[Katalog Kuliner](proyek/katalog-kuliner/README.md)**<br>Katalog kuliner Samarinda dengan saran AI dan kurasi sebelum pencatatan ERC-721.<br><a href="proyek/katalog-kuliner/README.md"><img src="https://raw.githubusercontent.com/dnsalfarizki17/katalog_kuliner_TIM5A/e180132f4abf187f709f24271c35ca5b5077091d/docs/Gambar3.1_Alur_Kurasi_AI.png" alt="Alur kurasi foto dan saran kategori untuk hidangan Samarinda" width="320"></a> |
 | **[ISEKAI IT](proyek/isekai-it/README.md)**<br>Ringkasan awal. | **[Mahakam Rasa](proyek/mahakam-rasa/README.md)**<br>Ringkasan awal. |
+| **[Kartu Flora Digital](proyek/kartu-flora-digital/README.md)**<br>Ringkasan awal. | |
 
-[Lihat katalog 20 proyek](CATALOG.md).
+[Lihat katalog 21 proyek](CATALOG.md).
 <!-- SFR-PORTFOLIO:END -->
 
 ## Repositori GitHub tim
