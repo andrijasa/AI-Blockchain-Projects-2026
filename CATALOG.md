@@ -21,3 +21,4 @@
 - [ISEKAI IT](proyek/isekai-it/README.md) · Ringkasan awal
 - [Mahakam Rasa](proyek/mahakam-rasa/README.md) · Ringkasan awal
 - [Kartu Flora Digital](proyek/kartu-flora-digital/README.md) · Ringkasan awal
+- [PENGEMBANGAN DAPP KATALOG PRODUK KREATIF TERPADU MENGGUNAKAN KECERDASAN BUATAN (CNN & LLM) DAN JARINGAN BLOCKCHAIN (ERC-721)](proyek/dapp-katalog-produk-kreatif/README.md) · Ringkasan awal
