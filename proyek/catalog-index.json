@@ -34,5 +34,57 @@
   "galeri-nft-polnes": {
     "title": "Galeri NFT Karya Mahasiswa Berbasis Smart Contract & AI",
     "path": "proyek/galeri-nft-polnes/README.md"
+  },
+  "galeri-karya-multimedia-3-princess": {
+    "title": "Sistem Galeri Karya Multimedia (Tim 3 Princess)",
+    "path": "proyek/galeri-karya-multimedia-3-princess/README.md"
+  },
+  "ecosort": {
+    "title": "EcoSort",
+    "path": "proyek/ecosort/README.md"
+  },
+  "multimediachain": {
+    "title": "MultimediaChain",
+    "path": "proyek/multimediachain/README.md"
+  },
+  "galeri-fotografi": {
+    "title": "Galeri Fotografi",
+    "path": "proyek/galeri-fotografi/README.md"
+  },
+  "sortify": {
+    "title": "SORTIFY: PLATFORM EDUKASI SAMPAH CERDAS TERINTEGRASI KECERDASAN BUATAN DAN TOKEN IPFS",
+    "path": "proyek/sortify/README.md"
+  },
+  "museum-digital": {
+    "title": "Museum Digital",
+    "path": "proyek/museum-digital/README.md"
+  },
+  "konserva-borneo": {
+    "title": "Konserva Borneo",
+    "path": "proyek/konserva-borneo/README.md"
+  },
+  "galeri-karya-multimedia-gkm": {
+    "title": "Galeri Karya Multimedia (GKM) Berbasis Kecerdasan Buatan dan Blockchain",
+    "path": "proyek/galeri-karya-multimedia-gkm/README.md"
+  },
+  "katalog-kuliner": {
+    "title": "Katalog Kuliner",
+    "path": "proyek/katalog-kuliner/README.md"
+  },
+  "isekai-it": {
+    "title": "ISEKAI IT",
+    "path": "proyek/isekai-it/README.md"
+  },
+  "mahakam-rasa": {
+    "title": "Mahakam Rasa",
+    "path": "proyek/mahakam-rasa/README.md"
+  },
+  "kartu-flora-digital": {
+    "title": "Kartu Flora Digital",
+    "path": "proyek/kartu-flora-digital/README.md"
+  },
+  "dapp-katalog-produk-kreatif": {
+    "title": "PENGEMBANGAN DAPP KATALOG PRODUK KREATIF TERPADU MENGGUNAKAN KECERDASAN BUATAN (CNN & LLM) DAN JARINGAN BLOCKCHAIN (ERC-721)",
+    "path": "proyek/dapp-katalog-produk-kreatif/README.md"
   }
 }
